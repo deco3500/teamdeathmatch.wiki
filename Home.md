@@ -9,4 +9,5 @@ Here is where we will be organising most of the research and documentation that 
 * [User Demographics Research Findings](https://github.com/deco3500/teamdeathmatch/wiki/User-Demographics-Research)
 
 ### Research Articles & Exploration
-   * [Knight Foundation Articles](https://github.com/deco3500/teamdeathmatch/wiki/Research:-Knight-Foundation-Article-from-Medium.com)
+   * [Knight Foundation Article](https://github.com/deco3500/teamdeathmatch/wiki/Research:-Knight-Foundation-Article-from-Medium.com)
+   * [Pew Research Center Article](https://github.com/deco3500/teamdeathmatch/wiki/Research:-Pew-Research-Center-Article)
