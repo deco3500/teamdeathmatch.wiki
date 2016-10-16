@@ -2,7 +2,10 @@ Research has been conducted into the demographics of people using mobile devices
 
 ## “News Goes Mobile: How People Use Smartphones to Access Information”
 A report based on a research study conducted with Nielsen and commissioned by Knight Foundation to explore how people use mobile platforms for news.
-Link: https://medium.com/mobile-first-news-how-people-use-smartphones-to/news-goes-mobile-how-people-use-smartphones-to-access-information-53ccb850d80a#.9xfa29yxu
+
+Link to source: 
+
+https://medium.com/mobile-first-news-how-people-use-smartphones-to/news-goes-mobile-how-people-use-smartphones-to-access-information-53ccb850d80a#.9xfa29yxu
 
 The user data contained within the report was obtained from a 24 month analysis of mobile news trends amongst participants. Those participants had their mobile devices monitored for activity in native apps as well as online activity. Further studies were conducted into aspects which could not be monitored accurately, such as consumption of news within social media apps like Twitter or Facebook.
 
