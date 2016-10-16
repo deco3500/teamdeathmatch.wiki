@@ -41,3 +41,7 @@ http://www.journalism.org/2016/07/07/the-modern-news-consumer/
 
 <!-- -->
 > _“Overall, more digital news consumers get their news online in the process of accomplishing other digital tasks (55%) than specifically seek the news out (44%).”_
+
+![](http://assets.pewresearch.org/wp-content/uploads/sites/13/2016/07/PJ_2016.07.07_Modern-News-Consumer_1-01.png)
+![](http://assets.pewresearch.org/wp-content/uploads/sites/13/2016/07/PJ_2016.07.07_Modern-News-Consumer_1-02.png)
+![](http://assets.pewresearch.org/wp-content/uploads/sites/13/2016/07/PJ_2016.07.07_Modern-News-Consumer_1-03.png)
