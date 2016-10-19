@@ -12,3 +12,4 @@ Here is where we will be organising most of the research and documentation that 
 ### Research Articles & Exploration
    * [Knight Foundation Article](https://github.com/deco3500/teamdeathmatch/wiki/Research:-Knight-Foundation-Article-from-Medium.com)
    * [Pew Research Center Article](https://github.com/deco3500/teamdeathmatch/wiki/Research:-Pew-Research-Center-Article)
+   * [American Press Institute Article](https://github.com/deco3500/teamdeathmatch/wiki/Research:-American-Press-Institute-Article)
