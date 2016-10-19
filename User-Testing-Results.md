@@ -29,7 +29,7 @@ Scenario 5 <br>
 User goal: Explore the user settings page <br>
 Task: Edit what news categories you prefer to see and sign out afterwards. 
 
-## Section 2: Usability Testing 
+### Section 2: Usability Testing 
 (Answered through a five-point response items (strongly disagree -- strongly agree) <br>
 Source: http://edutechwiki.unige.ch/en/Usability_and_user_experience_surveys
 
