@@ -1,2 +1,1 @@
-
-User/Demographics Research
+Extensive research has been conducted by the group into the demographics an application similar to ours would appeal to. We have investigated the direct competitors to our application and looked at their research and motivations into targeting that specific demographic. This research will be summarised and presented here at a later date.
