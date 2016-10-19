@@ -7,6 +7,7 @@ Here is where we will be organising most of the research and documentation that 
 * [User Testing Results Findings](https://github.com/deco3500/teamdeathmatch/wiki/User-Testing-Results-Findings)
 * [Mobile News Research Findings](https://github.com/deco3500/teamdeathmatch/wiki/Mobile-News-Research)
 * [User Demographics Research Findings](https://github.com/deco3500/teamdeathmatch/wiki/User-Demographics-Research)
+* [Prototype Videos](https://github.com/deco3500/teamdeathmatch/wiki/Prototype-Videos)
 
 ### Research Articles & Exploration
    * [Knight Foundation Article](https://github.com/deco3500/teamdeathmatch/wiki/Research:-Knight-Foundation-Article-from-Medium.com)
