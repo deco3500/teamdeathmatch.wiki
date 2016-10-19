@@ -45,9 +45,32 @@ Please spend a few minutes browsing through the app before answering the followi
 9. I felt very confident using the system <br>
 10. I needed to learn a lot of things before I could get going with this system <br>
 
-### Purpose
+## Purpose
 
 
-### Findings
+## Findings
+### User Scenarios
 _Task 1_
+
+### Usability Testing 
+1. I think that I would like to use this system frequently <br>
+![](https://i.gyazo.com/8eb2846f5510dce43ffb1d900199d60c.png)
+2. I found the system unnecessarily complex <br>
+![](https://i.gyazo.com/69aa6fcf986d28c67dc533f2f3a4668d.png)
+3. I thought the system was easy to use <br>
+![](https://i.gyazo.com/df7459a687f566abf4756cc0c3a0139b.png)
+4. I think that I would need the support of a technical person to be able to use this system <br>
+![](https://i.gyazo.com/d294067d50bd5469ad394128dcef2c6f.png)
+5. I found the various functions in this system were well integrated <br>
+![](https://i.gyazo.com/efa2635208d0beed9e2ac506e94e9840.png)
+6. I thought there was too much inconsistency in this system <br>
+![](https://i.gyazo.com/e00030aeba712c5df48ddfe5897fa994.png)
+7. I would imagine that most people would learn to use this system very quickly <br>
+![](https://i.gyazo.com/50930b9906b0ab9a433d038a7a1f60fe.png)
+8. I found the system very cumbersome to use <br>
+![](https://i.gyazo.com/e0f20eecab47a6d774d7b91cbd8d5a17.png)
+9. I felt very confident using the system <br>
+![](https://i.gyazo.com/7deadb31dab6e4e464aa454eeb24ebf2.png)
+10. I needed to learn a lot of things before I could get going with this system <br>
+![](https://i.gyazo.com/1c67041dc66fc568442e756229d4f633.png)
 
