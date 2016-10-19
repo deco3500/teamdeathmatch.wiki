@@ -10,27 +10,27 @@ Source: https://www.nngroup.com/articles/task-scenarios-usability-testing/ <br>
 Participants are to be observed by the facilitator. Facilitators should take note of the difficulties encountered by the users throughout the tasks
 
 Scenario 1 <br>
-User goal: Create a new playlist 
+User goal: Create a new playlist <br>
 Task: Create a new account and start a new session with breaking news, sports and science 
 
 Scenario 2 <br>
-User goal: Add user stories into your playlist
+User goal: Add user stories into your playlist <br>
 Task: Edit the playlist that you made and add user stories into your playlist 
 
 Scenario 3 <br>
-User goal: Explore the play and favourite buttons
+User goal: Explore the play and favourite buttons <br>
 Task: Play and favourite one of the videos in the playlist 
 
 Scenario 4 <br> 
-User goal: Get familiarised with the user profile page 
+User goal: Get familiarised with the user profile page <br>
 Task: Restart the application, log on to your account and view your saved playlists
 
 Scenario 5 <br> 
-User goal: Explore the user settings page
+User goal: Explore the user settings page <br>
 Task: Edit what news categories you prefer to see and sign out afterwards. 
 
 ## Section 2: Usability Testing 
-(Answered through a five-point response items (strongly disagree -- strongly agree)
+(Answered through a five-point response items (strongly disagree -- strongly agree) <br>
 Source: http://edutechwiki.unige.ch/en/Usability_and_user_experience_surveys
 
 Please spend a few minutes browsing through the app before answering the following questions <br>
