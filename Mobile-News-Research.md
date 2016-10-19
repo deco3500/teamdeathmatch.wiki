@@ -1,2 +1,1 @@
-
-Mobile News Research
+Extensive research has been conducted by the group into the current state of mobile-delivered or mobile-accessed news. We have investigated the demographics involved in mobile news, their daily habits, and their motivations. This research will be summarised and presented here at a later date.
