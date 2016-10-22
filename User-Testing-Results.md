@@ -50,7 +50,22 @@ Please spend a few minutes browsing through the app before answering the followi
 
 ## Findings
 ### User Scenarios
-_Task 1_
+_Task 1_ <br>
+* Most users did not have any issues on completing this task. However, one user was unsure whether there was an option to create an account as the screen was slightly smaller when testing on the phone, meaning the register button was cut off. <br>
+
+_Task 2_ <br>
+* Extra instructions had to be given to the users as some of them did not realise that the 'View Playlist' lead to a page where you could edit the playlist. <br>
+
+_Task 3_ <br>
+* The participants easily completed this task <br>
+
+_Task 4_ <br>
+* A user was slightly confused at the wording of the button 'Your List', but clicked it anyway and found that they were in the right place <br>
+* Some users was able to log in again easily and navigate to saved playlists <br>
+
+_Task 5_ <br>
+* The users could not edit the news categories in the current prototype as the prototype does not permit this but successfully logged out 
+
 
 ### Usability Testing 
 1. I think that I would like to use this system frequently <br>
