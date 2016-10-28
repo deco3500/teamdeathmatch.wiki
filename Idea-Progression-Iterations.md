@@ -53,4 +53,13 @@ A smaller iteration on the previous idea came in the form of an attempt to expan
 * Potentially stretching the target audience too wide
 
 # Idea/Iteration 4:
-social media stuff, curated lists
+The next iteration of Bulletin involved a feature called the curated lists. This iteration was born out of feedback from the tutors saying that Bulletin lacked social capabilities. Our answer to this critique was to further develop the idea of saving a news story and have that turn into a list of stories that can be shared and involved with other users playlists. After doing some research we found that people did in fact enjoy learning and understanding what news their friends are viewing. 
+
+### Pros:
+* Provides way for people to share what they are viewing with their friends
+* Ways to see add stories that your friends are viewing
+* Implemented with social media logins to make it easy for users to start and find their friends. 
+
+### Cons:
+* Detracts from the original idea and draws attention away from the category system
+* Very hard to market as comparisons can be drawn to social media feeds
