@@ -51,3 +51,6 @@ A smaller iteration on the previous idea came in the form of an attempt to expan
 ### Cons:
 * A lot of the videos we had expected to be included in the news delivered by the app are primarily driven by their visual content, making it a confusing experience to listen to
 * Potentially stretching the target audience too wide
+
+# Idea/Iteration 4:
+social media stuff, curated lists
